@@ -10,12 +10,12 @@
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | In progress | |
-| 2. Terminal | Yes (cf check still to do) | |
-| 3. TypeScript | Not yet | |
+| 1. Git and GitHub | yes | |
+| 2. Terminal | Yes (cf needs to be checked)| |
+| 3. TypeScript |yes | |
 | 4. HTTP, JSON and APIs | Yes | |
 | 5. SQL basics | Yes | |
-| 6. Keeping secrets safe | Not yet | |
+| 6. Keeping secrets safe |yes,on second try | 14.7 "where does the key go?"|
 | 7. Claude project | Not done: no paid plan, will use OpenCode | |
 
 ## Reflection
