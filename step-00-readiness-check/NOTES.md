@@ -2,9 +2,9 @@
 
 ## Tool versions
 - Node.js: 24.24.0
-- npm: 11.13.0
+- npm: 11.21.3
 - Git: 2.45.2
-- cf: not checked yet
+- cf: 1.1.0
 
 ## Checks
 
